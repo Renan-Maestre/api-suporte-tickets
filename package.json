@@ -1,0 +1,12 @@
+{
+  "name": "suporte-tickets",
+  "version": "1.0.0",
+  "description": "Api de gerenciamento de suporte baseado em tickets.",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js"
+  },
+  "author": "Renan Maestre",
+  "license": "ISC",
+  "type": "module"
+}
